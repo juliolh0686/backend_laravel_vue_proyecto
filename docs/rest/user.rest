@@ -1,0 +1,27 @@
+GET http://backend_laravel_vue_proyecto.test:8080/api/users
+
+###Guardar
+
+POST http://backend_laravel_vue_proyecto.test:8080/api/users
+Content-Type: application/json
+
+{
+    "name": "Julio Loarte",
+    "email": "john.does2@example.com",
+    "password": "password"
+}
+
+###Mostrar
+GET http://backend_laravel_vue_proyecto.test:8080/api/users/1
+Accept: application/json
+
+### Modificar
+PUT http://backend_laravel_vue_proyecto.test:8080/api/users/1
+Accept: application/json
+Content-Type: application/json
+{
+    "name": "Julio Loarte",
+    "email": "correo@gmail.com,
+    "password": "1234567"
+}           
+
